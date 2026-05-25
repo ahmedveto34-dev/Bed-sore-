@@ -1,0 +1,6 @@
+{
+  "name": "BedSore Guardian",
+  "description": "A high-priority nursing application for pressure ulcer prevention and workflow compliance.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
